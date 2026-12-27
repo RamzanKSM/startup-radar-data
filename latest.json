@@ -1,0 +1,10 @@
+{
+  "collected_at": "2026-12-27T00:45:43Z",
+  "period": {
+    "start": "2026-12-26T16:45:43Z",
+    "end": "2026-12-27T00:45:13Z"
+  },
+  "source": "x-recent",
+  "status": "disabled",
+  "findings": []
+}
